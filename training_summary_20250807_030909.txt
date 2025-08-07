@@ -1,0 +1,15 @@
+Training Summary - 20250807_030909
+==================================================
+
+Model: ResNet50 Classifier
+Number of classes: 24
+Classes: S001, S002, S003, S004, S005, S006, S007, S008, S009, S010, S011, S012, S013, S014, S015, S016, S017, S018, S019, S020, S021, S022, S023, S024
+Total epochs: 50
+Batch size: 32
+Device: cuda:0
+
+Results:
+Best validation accuracy: 82.22% (Epoch 47)
+Final validation accuracy: 80.78%
+Lowest validation loss: 0.570184 (Epoch 29)
+Peak GPU memory usage: 2520.4MB
